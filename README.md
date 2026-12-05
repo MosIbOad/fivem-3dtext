@@ -19,8 +19,7 @@ A standalone, zero-dependency, high-performance 3D text label system for FiveM w
 
 1. Download or clone this repository into your server's `resources` directory:
    ```bash
-   git clone [https://github.com/MosIbOad/fivem-3dtext.git](https://github.com/MosIbOad/fivem-3dtext.git)
-   ```
+   git clone https://github.com/MosIbOad/fivem-3dtext.git
 2. Ensure the folder is named `fivem-3dtext`.
 3. Add the following line to your `server.cfg`:
    ```cfg
